@@ -1,0 +1,25 @@
+{
+  "aspect": "16:9",
+  "video_model": "kling",
+  "lipsync_models": ["sync-pro", "latentsync"],
+  "min_lipsync": 85,
+  "language": "en",
+  "voice_id": "PASTE_VOICE_ID",
+  "presenter_rights": "ai",
+  "presenter": "a friendly South Asian man in his late twenties, short dark hair, short beard, plain black shirt",
+  "product_photo": "pack.png",
+  "setting": "warm, softly lit home kitchen, wooden table, plants and shelves out of focus, golden light",
+  "scenes": [
+    {
+      "say": "Here is an easy idea for your morning smoothie.",
+      "action": "Talks to camera in a relaxed way, gesturing with one hand, the pack stays on the table"
+    },
+    {
+      "say": "This is maca powder. One spoon, blend, done.",
+      "action": "Picks up the pack, lifts it beside their face with the label to the camera, then smiles"
+    }
+  ],
+  "captions": true,
+  "end_card": true,
+  "cta": "Find it in store"
+}

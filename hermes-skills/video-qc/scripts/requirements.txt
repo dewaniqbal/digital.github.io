@@ -1,0 +1,6 @@
+mediapipe>=1.5,<2
+numpy>=1.26
+opencv-contrib-python>=4.10
+python_speech_features==0.6
+scipy>=1.11
+torch>=2.4
